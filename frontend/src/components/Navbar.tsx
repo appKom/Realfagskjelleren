@@ -3,7 +3,7 @@ import { Menu, X } from "lucide-react";
 import piDame from "/00_pi_dame.svg";
 
 const navLinks = [
-  { label: "Booking", href: "/booking" },
+  { label: "Booking", href: "/bookinginfo" },
   { label: "Lokale", href: "/lokale" },
   { label: "Om oss", href: "/om-oss" },
   { label: "Kontakter", href: "/kontakter" },
